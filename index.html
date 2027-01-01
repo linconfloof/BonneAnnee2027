@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bonne Année 2027 ✨</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;overflow:hidden;background:radial-gradient(ellipse at bottom,#1b2735 0%,#090a0f 100%);color:white;font-family:Georgia,serif;text-align:center;display:flex;align-items:center;justify-content:center;padding:24px}
+.star{position:absolute;background:white;border-radius:50%;animation:twinkle 2s infinite alternate}
+@keyframes twinkle{from{opacity:.2;transform:scale(.8)}to{opacity:1;transform:scale(1.4)}}
+.box{position:relative;z-index:2;max-width:650px}
+h1{font-size:54px;color:#ffd700;margin:10px 0;text-shadow:0 0 25px rgba(255,215,0,.7)}
+p{font-size:21px;line-height:1.8;font-style:italic}
+.emoji{font-size:52px}
+.signature{margin-top:28px;font-size:18px;color:#ffe9a8}
+</style>
+</head>
+<body>
+<div class="box">
+<div class="emoji">✨🎆✨</div>
+<h1>Bonne Année 2027</h1>
+<p>
+Quand les étoiles brillent dans la nuit,<br>
+Elles portent nos rêves, nos espoirs, nos envies.<br>
+Que cette nouvelle année qui commence<br>
+T'apporte la paix, la joie et la chance.<br><br>
+Que chaque jour soit une lumière,<br>
+Que le bonheur éclaire ta route entière,<br>
+Santé, réussite et doux moments partagés,<br>
+Pour une année pleine de beauté.
+</p>
+<div class="signature">Avec tous mes vœux — Lincoln</div>
+</div>
+<script>
+for(let i=0;i<160;i++){
+  let s=document.createElement('div');
+  s.className='star';
+  let size=Math.random()*3+1;
+  s.style.width=size+'px';
+  s.style.height=size+'px';
+  s.style.left=Math.random()*100+'vw';
+  s.style.top=Math.random()*100+'vh';
+  s.style.animationDelay=Math.random()*2+'s';
+  document.body.appendChild(s);
+}
+</script>
+</body>
+</html>
